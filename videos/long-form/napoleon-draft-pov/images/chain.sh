@@ -1,0 +1,11 @@
+#!/bin/bash
+cd "$(dirname "$0")"
+while pgrep -f "bash fetch\.sh" >/dev/null; do sleep 3; done
+bash fetch.sh <<EOT
+i51 hf_20261121_152037_053c1bc7-8ff0-4575-986b-5ca09edcdd6f
+i54 hf_20261121_152036_bf77151f-51d8-4a31-8eb8-c31f1df8493b
+i55 hf_20261121_152038_785ce726-34fc-4352-8f4f-9bc17e728634
+i58 hf_20261121_152037_517a4829-446b-4b4c-beb6-84b4c03e404f
+i60 hf_20261121_152047_b7c3bfcb-99a9-40a8-a601-c36c8a2a9940
+i61 hf_20261121_152037_a946c6a1-96f8-4b17-8244-1fe2438ebba4
+EOT

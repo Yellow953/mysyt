@@ -1,0 +1,7 @@
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/fallout-shelter-14-days/output/chunks/f0.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/fallout-shelter-14-days/output/chunks/f1.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/fallout-shelter-14-days/output/chunks/f2.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/fallout-shelter-14-days/output/chunks/f3.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/fallout-shelter-14-days/output/chunks/f4.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/fallout-shelter-14-days/output/chunks/f5.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/fallout-shelter-14-days/output/chunks/f6.mp4'

@@ -1,0 +1,10 @@
+# Production notes: pov-alien-invasion-crush (2026-11-20)
+- Script: Joe's ChatGPT script VERBATIM (63 voice clips, 1,254 words; alien_data.py checks verbatim). Voice 587.0 s, total 589.2 s = 9:49 (approved).
+- Pipeline: alien_data.py -> clips/NN.mp3 (check_clips: 0 suspicious of 63) -> build_voice.py -> timeline_alien.py -> remotion/src/alienTimeline.json; mix_alien.py "Mediterranean View - Everet Almond.mp3" mix -> audio/mix.wav (-13.9 LUFS).
+- Visuals: AlienLF.tsx (comp Alien30/Alien60, alienIndex.ts). 34 ILL rows (20 illustrations, shared between adjacent rows, 1.0-1.17 crops every ~3.6 s) and 29 CUT rows (painted bg + moving sprites; rows over 5.4 s split into sub-shots). Plan tables ILLROWS/ILLIMG/CUT at the top of AlienLF.tsx. Assets in remotion/public/alien/.
+- Crush: the crush+couple sprite sheet failed 4x (dark red-glow background whenever the red beanie is on a sheet; magenta and green both tried), so she exists ONLY in whole illustrations. CUT rows show Mr. Yellow Scarf alone with aliens/props. Fix for a future video: generate her as separate single-pose images, or on a sheet without the red hat then colour it.
+- Brightness: all backgrounds/illustrations mean luma >= 119 (n24 143, thumbnail 96); only yellow is the scarf (captions highlight in yellow as in other videos).
+- Render: `bash scripts/long-form/render_pending_alien.sh alien` (6 chunks of 5892 frames at 60 fps, --concurrency=2, resumable) -> output/pov-alien-invasion-crush.mp4. Stills: `cd remotion; node alien_stills.mjs <dir> <frames at 30fps>`.
+- Weak spots: crush absent from CUT shots; illustrations reused across adjacent rows (i04, i07, n09, i19, n24, i27, i33, i39, i41, i49, i54, i56, i59, i60); sprites hold one pose per shot; beam/walker sprites are static props.
+
+- FINAL RENDER DONE 2026-11-20: output/pov-alien-invasion-crush.mp4 (589.2 s, 1920x1080, 60 fps, -13.9 LUFS); first 45 s transcript matches the script; 8 frames spot-checked. Glitch-repaired copy: output/pov-alien-invasion-crush_fixed.mp4 (upload that one if the scan finished).

@@ -1,0 +1,8 @@
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/space-station-371-days/output/chunks/s0.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/space-station-371-days/output/chunks/s1.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/space-station-371-days/output/chunks/s2.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/space-station-371-days/output/chunks/s3.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/space-station-371-days/output/chunks/s4.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/space-station-371-days/output/chunks/s5.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/space-station-371-days/output/chunks/s6.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/space-station-371-days/output/chunks/s7.mp4'

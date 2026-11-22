@@ -133,3 +133,26 @@ Open on a paradox, not an intro ("everything still exists, so why would the worl
 - Remotion renders with `--gl=angle` can emit lone corrupted frames (the picture tiled in a 3x3 grid, random, not reproducible: the same frame renders clean as a still). The salary video had 43 of them (35 in the first 53 s). Joe caught them at 0:23-0:24.
 - After every final render, run `.venv/bin/python scripts/long-form/fix_glitches.py videos/long-form/<slug> <final-name>` (scan ~5 min, drops bad frames and repeats the previous one, re-encodes to `<final-name>_fixed.mp4`; the original is untouched). Check the _fixed file, not the original, before upload.
 - Status: evidence from ONE video (hypothesis for the cause: GPU raster under load); check IKEA and lottery renders too.
+
+## Joe feedback (2026-11-21, fallout shelter): Claude's 5 test scripts vs ChatGPT
+- Joe: "your script sucks" on Claude's fallout v1 (kept as script-claude-v1-rejected.md); he pasted ChatGPT's rewrite and said take it EXACTLY (saved verbatim in videos/long-form/fallout-shelter-14-days/script.md). Claude's other 4 test scripts (napoleon-draft-pov, victorian-factory-pov, humans-could-hibernate, space-station-365-days) are unjudged by Joe; treat them as drafts, not approved.
+- What ChatGPT did better (its own reasoning): (1) do NOT promise a claim the science does not support ("you only needed 3" was misleading; the 7-10 rule is a rough approximation, safety depends on location and official guidance): promise the QUESTION, answer it honestly; (2) title = story premise + the exact search question ("How Long Should You REALLY Stay?"); (3) a recurring comic character (Gary, last cracker) that pays off at the end; (4) a simple day-by-day escalation with a NEW problem each day (food, water, radio, rumors) instead of joke-driven samey chapters; (5) the key rule explained mid-video as a visual search-intent payoff, not spoiled or buried; (6) plain very short one-idea lines, easy to voice; (7) editing notes (new visual/problem every 20-30 s, slow the pacing when the door opens).
+- Rule: for long-form, default to Joe's ChatGPT script verbatim when he pastes one; when Claude writes a script, start from these 7 traits, never over-promise a factual claim in the hook, and expect Joe to compare against ChatGPT.
+
+## Production lessons (2026-11-21, 5 parallel builds)
+- Joe: never render for him; give the render command and he runs it in his terminal to see progress. Each render_pending_<p>.sh now chains fix_glitches (one command; upload the _fixed.mp4).
+- Check memory (music dislikes) BEFORE assigning a track: Mirror Mirror was assigned again after Joe disliked it on 11-14; fixed by re-mixing (mix_fall.py "<track>" mix).
+- Grady reads ChatGPT scripts SLOWER than their stated runtime this time (1,100-1,340 narrated words = 9-11 min incl. pauses), contradicting the 75% note above for shorter scripts. Warn Joe up front when a script will exceed 5-6 min.
+- 5 parallel builds share the Higgsfield account: only 6-8 concurrent jobs, many retries; cost per item still ~30-35 cr per video.
+
+## Joe feedback (2026-11-21, fallout review) - applies to all future long-forms
+- Music: Joe dislikes "Mirror Mirror" AND "Santa Clarita" under voice. Never assign them to long-forms; audition 2-3 other library tracks (mix_<track>.wav) and let him pick.
+- Illustrate the headline subject: a nuclear/fallout video with NO mushroom cloud or fallout imagery was rejected. Before production, list the 3-4 things the title promises the viewer to SEE and make sure each has an illustration (fallout v2 added 4: mushroom cloud x2, fallout dust x2).
+- Do not over-use the recurring comic character: Gary in 12 of 60 rows (incl. the ending) was too much. Cap the gag to 3-4 beats, never close the video on it; end on the video's real payoff + CTA.
+- Cutting rows from a script: keep the clip files under their original numbers, drop the rows in fall_data.py (DROP), and map tables by original row (see FallLF.tsx KEPT/NEW and mix_fall.py NEW). v1 backup in videos/long-form/fallout-shelter-14-days/v1_backup/.
+
+## Thumbnail lessons (2026-11-22, Joe picks)
+- What Joe picked/liked: ONE huge clear subject + shocked character pointing at it + short bold yellow-orange headline ("14 DAYS?!", "STUCK?!", "YOU'RE DRAFTED!", "COULD YOU SURVIVE?"). A black space background is fine when Earth/station/suit are bright. Joe rejected the first 3 Victorian concepts (score split, knocker-up, 12 hours) before accepting the score-meter split in a cleaner form.
+- ALWAYS spell-check the baked headline before accepting (hibernate came back "HYBERNATE?!"). Meter/graphic thumbnails must match the number in the headline.
+- Make 1280x720 under 2 MB copies as thumbnail/thumbnail.png (cleanup_lf.py's safety check needs that name).
+- cleanup_lf.py keeps the NEWEST mp4: run it only after every _fixed.mp4 exists and is final, else it can delete the fixed file.

@@ -1,5 +1,6 @@
 # Competitors: the source of every idea
 Single source of truth for competitor channels and their proven videos. Stage A (`viral-research`) refreshes it; Stage B (`script-writer`) builds ideas ONLY from rows here.
+**LAST REFRESHED: 2026-11-21 (long-form track, Chrome read-only; see §0 below).**
 Seeded 2026-10-31 by moving data out of research/short-form/2026-10-27..10-31 notes (no new numbers). Every number carries the date it was SEEN. Blank = not recorded; never fill a blank by guessing.
 
 **Columns**
@@ -7,6 +8,26 @@ Seeded 2026-10-31 by moving data out of research/short-form/2026-10-27..10-31 no
 - `vs norm`: views ÷ the channel's typical recent views (only when we sampled them). `vs subs`: views ÷ subscribers (a weaker proxy, used when no norm sample exists). Never mix the two.
 - `fmt`: S = Short, L = long-form (minutes). A long-form hit proves the CONCEPT has demand, not that it works as a Short.
 - In the analysis columns, **obs:** = seen in the video/transcript/page, **hyp:** = our guess at why it worked.
+
+---
+
+## 0. Long-form refresh 2026-11-21 (all numbers SEEN 2026-11-21 on channel Videos tabs, Latest order; ages are YouTube relative ages; titles only, videos/thumbnails NOT opened)
+Norm = median of the ~10-12 newest visible long videos. Nothing found newer than 11-12 on Hypothetically (newest 1mo old).
+| Channel (subs, seen 11-21) | Norm | Outliers (views, age) | Flops |
+|---|---|---|---|
+| Ink Explainer (176K) | ~125K | "How Long Would You Survive in Every Era of Earth?" 880K, 2w (~7x), 21:20; "Your Entire Life as an Ancient Human" 77K, 8d (POV, below norm) | ADHD 14K (2d, young) |
+| Paper Billions (25K, 7 videos) | ~233K | "How a Chinese Spy Got Inside Nvidia" 3.2M, 10d; "Why Nvidia Would Fail Without Jensen Huang" 1.3M, 8d; "Why the Stock Market Just Crashed" 1.2M, 12d (now); later ones 39-90K | AI Bubble 84K (1d) |
+| Ink Story (10.2K) | ~102K (median of 12) | "What Did WW2 Soldiers Actually Do All Day?" 1.1M, 3w (~11x); US Army ranks 455K, 1mo; German Army levels 380K, 1mo | 7 Worst Times to Be a Soldier 2.8K (5d); Japanese soldiers 5.4K, 3mo |
+| OminiAM (8.28K) | ~9K | "Future 1B Years" 875K, 1mo; "Last Human on Earth" 492K, 1mo; "Never Discovered Clothes" 344K, 1mo | all 6 newest 0.8K-17K: the hits are a one-off month; "Every Level of Wealth" 2.8K, "Every IQ Level" 9.1K, "Every Era" 5.3K (his own ladder pivot flopped) |
+| Lost Legacy (240K) | ~98K | "Your Life as an Eta (lowest caste)" 346K, 4mo; Onnagata 330K, 3mo; Haenyeo 249K, 3mo; Kumari 248K, 2mo; Heian Court Lady 239K, 3w (~2.4x) | Flayed God Impersonator 93K (6d), Sin Eater 52K (13d), Gladiatrix 47K, Samurai Executioner 34K |
+| Hypothetically (344K) | ~150K | Time Traveler $1B 959K, 3mo (~6x); no outlier since 11-12 | POV 8 Year Old King 106K (1mo), Space Station Aliens 113K, POV Hunted for $1M 291K (2mo, 2x) |
+| Arnie Finance (165K, 20 videos) | ~34K (median of 12) | Farmer 197K, 1mo (~5.8x); Island 85K | Beekeeper 9.3K, Nigeria 11K, Lottery 12K, Off-Grid Woods 67K (9d, ok) |
+| POV Simple Finance (23.7K) | ~50K | Stepmom Got House 84K, 8d; Walked Out in Hospital 76K, 9d (earlier 684K rusty garage now past) | Son/retirement home 6.7K (20h, young), 5 of 8 newest in the 17-84K band; elder/brother-loan POVs 22-33K |
+| Nate's Money Map (1.22K) | ~1K | none in newest 12 (best 8K) | whole newest page flat; the 300K boss hits are older |
+| Apefully (38.6K) | ~30K | "Why Evolution Programmed Women To Want Older Men" 98K, 5d (~3x); "Locked Men Into Going Once" 82K, 3d | most 6-46K |
+| Legend POV (3.56K) | ~5K | "POV: Your Life at Every Level of Starting a Farm With No Money" 225K, 3w (~45x) | cabin ladders 1.7-5.5K |
+| CEOzoned (32.8K) | ~10K | "ENTIRE History of Warren Buffett" 406K, 13d (~40x); KFC 44K | Trump 4K, Nokia 8K, Adidas 7K |
+Notes (hyp:): (1) Month-old hits on OminiAM did NOT carry the next 6 videos: premise, not channel, decides. (2) Farm/off-grid "starting with no money" ladder = 225K on a 3.5K channel: self-sufficiency wish + "no money" underdog. (3) Ink Explainer's "How Long Would You Survive in Every Era" matches Bernard Films' 9.4M Short (§2b): the survive-across-eras premise is validated in both formats. (4) Lost Legacy: caste/outcast/ritual roles with a harsh stake (Eta, Onnagata, Kumari) 250-350K; occupations (Kabuki, Gladiatrix, Samurai) 34-57K. (5) No channel showed a fresh "survive N days" or "you wake up as" long-form outlier in this pass; a keyword search sorted for the week returned only 95-158-view clones. Not visited: Paint Professor, Awaken, Ranks, Built On You (handles not known), thumbnails (not opened).
 
 ---
 

@@ -1,0 +1,422 @@
+[
+ {
+  "text": "You signed up to spend six months in space. You've packed your bags, said goodbye to your family, and promised everyone you'll be home soon.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "01.mp3",
+  "row": 1
+ },
+ {
+  "text": "Then, on Day 84, you look out the window. Your ride home is leaking coolant. And suddenly, your six-month mission has no return date.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "02.mp3",
+  "row": 2
+ },
+ {
+  "text": "You're not completely alone. There are other astronauts with you. But the one thing everyone wants to know is the same: When are we going home?",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "03.mp3",
+  "row": 3
+ },
+ {
+  "text": "And what happens to your body when one year in space becomes your new reality?",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "04.mp3",
+  "row": 4
+ },
+ {
+  "text": "Congratulations. You're now living inside a giant metal laboratory orbiting Earth at around 28,000 kilometers per hour.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "05.mp3",
+  "row": 5
+ },
+ {
+  "text": "Every 90 minutes, you complete another lap around the planet. Sixteen sunrises. Sixteen sunsets. And absolutely no normal walking.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "06.mp3",
+  "row": 6
+ },
+ {
+  "text": "You push yourself away from a wall and accidentally crash into a storage cabinet. Welcome to your new home.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "07.mp3",
+  "row": 7
+ },
+ {
+  "text": "The station has everything you need: oxygen systems, water recycling, food supplies, computers, and communication with Earth.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "08.mp3",
+  "row": 8
+ },
+ {
+  "text": "But there's one important detail. Almost everything that keeps you alive depends on machines working correctly.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "09.mp3",
+  "row": 9
+ },
+ {
+  "text": "So you learn the emergency procedures. You learn how to monitor the air. You learn where the fire extinguishers are.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "10.mp3",
+  "row": 10
+ },
+ {
+  "text": "And you learn that in space, a small problem can become a very big problem.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "11.mp3",
+  "row": 11
+ },
+ {
+  "text": "Two weeks pass. And your body starts behaving strangely.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "12.mp3",
+  "row": 12
+ },
+ {
+  "text": "On Earth, gravity pulls fluids toward your legs. In space, that effect disappears. Fluids shift toward your upper body and head.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "13.mp3",
+  "row": 13
+ },
+ {
+  "text": "Your face becomes puffier. Your legs can look thinner. And your eyes can experience changes caused by pressure and fluid shifts.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "14.mp3",
+  "row": 14
+ },
+ {
+  "text": "NASA calls one group of these effects Spaceflight-Associated Neuro-ocular Syndrome, or SANS. Some astronauts experience changes in the shape of their eyes and their vision. So you start getting regular eye examinations.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "15.mp3",
+  "row": 15
+ },
+ {
+  "text": "Then comes the next problem. Your muscles and bones don't need to work against gravity anymore. Your body starts losing muscle and bone strength.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "16.mp3",
+  "row": 16
+ },
+ {
+  "text": "Astronauts fight this with around two hours of exercise every day. You strap yourself to a treadmill using bungee cords. You pedal a stationary bike. You lift weights on a machine designed for space.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "17.mp3",
+  "row": 17
+ },
+ {
+  "text": "Two hours of exercise. Every single day. Because if you don't, coming home could be a lot harder than getting there.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "18.mp3",
+  "row": 18
+ },
+ {
+  "text": "You thought the hardest part of space would be floating around. No. It's the plumbing.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "19.mp3",
+  "row": 19
+ },
+ {
+  "text": "The toilet uses airflow and suction because nothing naturally falls downward. And when it stops working, you can't call a plumber. You have to help fix it.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "20.mp3",
+  "row": 20
+ },
+ {
+  "text": "Astronauts have repaired space toilets before, and the experience is about as glamorous as it sounds.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "21.mp3",
+  "row": 21
+ },
+ {
+  "text": "Then there's the water. You can't just open a tap and waste half a glass. The station recycles water from humidity, sweat, and urine.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "22.mp3",
+  "row": 22
+ },
+ {
+  "text": "NASA has demonstrated a system capable of recovering around 98 percent of the water collected for recycling. Yes. Some of the water you drink has been recycled.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "23.mp3",
+  "row": 23
+ },
+ {
+  "text": "And no, it isn't simply poured back into a bottle. It's processed through filters and purification systems. You decide not to think about it. You take a sip. It's fine. Probably.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "24.mp3",
+  "row": 24
+ },
+ {
+  "text": "December 14, 2022. A real spacecraft docked to the International Space Station develops a serious coolant leak.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "25.mp3",
+  "row": 25
+ },
+ {
+  "text": "It's the Soyuz MS-22. This is the capsule that brought astronaut Frank Rubio and two Russian cosmonauts into space.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "26.mp3",
+  "row": 26
+ },
+ {
+  "text": "The leak is detected on the spacecraft's external cooling system. The crew is safe inside the station. But the capsule's ability to bring them home normally is now in question.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "27.mp3",
+  "row": 27
+ },
+ {
+  "text": "You look through the window. Your ride home is still attached. But it's no longer considered safe for a normal crew return.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "28.mp3",
+  "row": 28
+ },
+ {
+  "text": "Ground control starts investigating. And you hear the words you never wanted to hear: Your mission is being extended.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "29.mp3",
+  "row": 29
+ },
+ {
+  "text": "At first, you tell yourself it's fine. A few extra days. Maybe a few weeks. You'll handle it.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "30.mp3",
+  "row": 30
+ },
+ {
+  "text": "But the longer you stay, the more you realize how much of your life is now controlled by people on the ground.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "31.mp3",
+  "row": 31
+ },
+ {
+  "text": "You can't book a flight. You can't go home for a family birthday. You can't even step outside without a spacesuit and an entire mission plan.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "32.mp3",
+  "row": 32
+ },
+ {
+  "text": "You continue your experiments. You repair equipment. You exercise. You eat packaged meals. And every day, you check for updates.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "33.mp3",
+  "row": 33
+ },
+ {
+  "text": "Then, finally, a solution arrives. Russia launches an uncrewed replacement Soyuz spacecraft. It docks with the station. It has no crew inside. It's there to bring you home. But you still have to wait.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "34.mp3",
+  "row": 34
+ },
+ {
+  "text": "Six months. That was the plan. By now, you were supposed to be back on Earth. Instead, you're still floating around the same station.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "35.mp3",
+  "row": 35
+ },
+ {
+  "text": "The novelty has disappeared. The view of Earth is still incredible. But you've seen it thousands of times.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "36.mp3",
+  "row": 36
+ },
+ {
+  "text": "You know every sound the station makes. You know where every tool is stored. You can recognize your crewmates by their footsteps. Well, technically, you recognize them by the way they push off walls.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "37.mp3",
+  "row": 37
+ },
+ {
+  "text": "And the hardest part isn't the equipment. It's the distance. Your family is living normal life back home. Birthdays happen without you. People get older. Your friends move forward.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "38.mp3",
+  "row": 38
+ },
+ {
+  "text": "You can speak to them through video calls, but you can't hug them.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "39.mp3",
+  "row": 39
+ },
+ {
+  "text": "Astronaut Frank Rubio later described the emotional challenge of having his mission extended from six months to more than a year.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "40.mp3",
+  "row": 40
+ },
+ {
+  "text": "And this is the part that makes a year in space different. You're not just surviving in a strange environment. You're missing life on Earth.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "41.mp3",
+  "row": 41
+ },
+ {
+  "text": "More than eight months have passed. Your daily routine has become automatic.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "42.mp3",
+  "row": 42
+ },
+ {
+  "text": "Wake up. Check the schedule. Exercise. Work. Eat. Call home. Sleep. Repeat.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "43.mp3",
+  "row": 43
+ },
+ {
+  "text": "The station keeps moving. The machines keep working. And your body keeps adapting. But there's still a price.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "44.mp3",
+  "row": 44
+ },
+ {
+  "text": "Bones can lose roughly one to one-and-a-half percent of their density per month during some four-to-six-month missions. Exercise helps reduce that loss, but it doesn't make the risk disappear.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "45.mp3",
+  "row": 45
+ },
+ {
+  "text": "Your vision is monitored. Your muscles need constant work. Your sleep schedule needs protection. And you start wondering what it will feel like to stand on solid ground again.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "46.mp3",
+  "row": 46
+ },
+ {
+  "text": "September 27, 2023. After 371 days in space, your capsule finally returns to Earth. The parachute opens. The ground gets closer. Then... Impact. You're home.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "47.mp3",
+  "row": 47
+ },
+ {
+  "text": "You try to stand. Bad idea. Gravity feels like someone turned the difficulty setting up to maximum.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "48.mp3",
+  "row": 48
+ },
+ {
+  "text": "Your legs are sore. Your balance feels strange. The ground doesn't move, but your brain still has to readjust.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "49.mp3",
+  "row": 49
+ },
+ {
+  "text": "Medical teams help you out of the capsule. And after more than a year, you can finally feel the weight of your own body again.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "50.mp3",
+  "row": 50
+ },
+ {
+  "text": "This isn't just a fictional scenario. NASA astronaut Frank Rubio really did spend 371 days aboard the International Space Station. His original mission was expected to last about six months.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "51.mp3",
+  "row": 51
+ },
+ {
+  "text": "But after the Soyuz MS-22 coolant leak, he and his crewmates returned in a replacement spacecraft. He became the first American astronaut to complete a single spaceflight lasting more than a year.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "52.mp3",
+  "row": 52
+ },
+ {
+  "text": "And he wasn't the first human to spend that long in space. Russian cosmonaut Valeri Polyakov spent about 438 days aboard the Mir space station.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "53.mp3",
+  "row": 53
+ },
+ {
+  "text": "So what broke first? The air? The station's life-support systems? The toilet? Your bones? Not exactly.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "54.mp3",
+  "row": 54
+ },
+ {
+  "text": "The station kept functioning. The toilet could be repaired. The water could be recycled. Your body could adapt, with careful exercise and medical monitoring.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "55.mp3",
+  "row": 55
+ },
+ {
+  "text": "But the original plan? That broke on Day 84. And suddenly, a six-month mission became a 371-day journey.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "56.mp3",
+  "row": 56
+ },
+ {
+  "text": "Because the biggest challenge of living in space isn't just surviving the technology. It's being separated from everything that makes Earth feel like home.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "57.mp3",
+  "row": 57
+ },
+ {
+  "text": "And when you finally return, you realize something. You spent an entire year looking down at Earth. But the thing you wanted most was simply to stand on it again.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "58.mp3",
+  "row": 58
+ },
+ {
+  "text": "Now your turn. Could you survive 371 days on the International Space Station? And what's the one thing from Earth you'd miss the most? Tell me in the comments.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "59.mp3",
+  "row": 59
+ },
+ {
+  "text": "Subscribe for the next survival scenario. And don't worry... We'll make sure your ride home actually works.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "60.mp3",
+  "row": 60
+ }
+]

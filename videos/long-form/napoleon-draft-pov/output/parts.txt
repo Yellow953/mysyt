@@ -1,0 +1,6 @@
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/napoleon-draft-pov/output/chunks/n0.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/napoleon-draft-pov/output/chunks/n1.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/napoleon-draft-pov/output/chunks/n2.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/napoleon-draft-pov/output/chunks/n3.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/napoleon-draft-pov/output/chunks/n4.mp4'
+file '/Users/yellow/Projects/MrYellowScarf/videos/long-form/napoleon-draft-pov/output/chunks/n5.mp4'

@@ -1,6 +1,6 @@
 {
  "_readme": "Source of truth for the long-form track. Read this first when Joe says 'continue the long-form project'. Update on every stage change. Approvals are recorded ONLY from Joe's chat messages, with date and the exact thing approved.",
- "updated": "2026-11-19",
+ "updated": "2026-11-22",
  "track": {
   "status": "built-awaiting-first-research",
   "decided": [
@@ -472,7 +472,7 @@
    "files": "videos/long-form/pov-zombie-supermarket/"
   }
  ],
- "next_action": "Yacht + zombie: Joe runs render_pending.sh yacht / zombie, picks Flow thumbnails, then upload approval. Cattle upload as before.",
+ "next_action": "5 long-forms built; thumbnails chosen. Joe: finish renders (hibernate _fixed missing), pick Victorian music (audio/mix_*.wav), then upload in the order in videos/long-form/UPLOAD_PLAN.md. Do NOT run cleanup_lf.py --apply until every _fixed.mp4 exists and is uploaded (it keeps the newest mp4 and could delete the fixed one).",
  "gate_status": {
   "1_discovery": "2026-11-12: Joe picked #2 (money what-if) and #3 (boss POV); rejected #1 (no 'worst deal in history' stuff)."
  },

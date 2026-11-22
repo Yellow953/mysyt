@@ -1,0 +1,450 @@
+[
+ {
+  "text": "It's 1812. You're twenty years old, living in France, and you've just drawn number seven.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "01.mp3",
+  "row": 1
+ },
+ {
+  "text": "Congratulations. You've been selected for Napoleon's army.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "02.mp3",
+  "row": 2
+ },
+ {
+  "text": "Your destination? Russia.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "03.mp3",
+  "row": 3
+ },
+ {
+  "text": "Your travel companions? Around 450,000 soldiers marching into one of the most disastrous military campaigns in history.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "04.mp3",
+  "row": 4
+ },
+ {
+  "text": "And here's the problem. Napoleon expects to win. But you just want to get home alive.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "05.mp3",
+  "row": 5
+ },
+ {
+  "text": "Let's see how long you last.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "06.mp3",
+  "row": 6
+ },
+ {
+  "text": "Under Napoleon, military conscription is part of everyday life. When you're eligible, your name can be placed on the recruitment list.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "07.mp3",
+  "row": 7
+ },
+ {
+  "text": "Men draw numbers, and the local quota determines who must serve. There is one way out.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "08.mp3",
+  "row": 8
+ },
+ {
+  "text": "If you have enough money, you can arrange for another man to take your place. It's called remplacement. Rich families can sometimes buy their sons a way out.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "09.mp3",
+  "row": 9
+ },
+ {
+  "text": "You check your pockets. One button. Some lint. And a receipt for a sandwich.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "10.mp3",
+  "row": 10
+ },
+ {
+  "text": "You're going to war.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "11.mp3",
+  "row": 11
+ },
+ {
+  "text": "You report to your regiment. They give you a blue uniform, a musket, ammunition, and a backpack. Your training begins.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "12.mp3",
+  "row": 12
+ },
+ {
+  "text": "You learn how to load your weapon, march in formation, and follow orders.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "13.mp3",
+  "row": 13
+ },
+ {
+  "text": "Your sergeant has one piece of advice: Look after your feet. You laugh. He doesn't.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "14.mp3",
+  "row": 14
+ },
+ {
+  "text": "Because your army doesn't have modern trucks, comfortable buses, or endless supply stations. You're going to walk. And walk. And walk some more.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "15.mp3",
+  "row": 15
+ },
+ {
+  "text": "You share sleeping space with strangers, eat basic rations, and learn that military life is considerably less exciting than the paintings make it look.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "16.mp3",
+  "row": 16
+ },
+ {
+  "text": "Then, in June, the order arrives. You're going to Russia.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "17.mp3",
+  "row": 17
+ },
+ {
+  "text": "June 1812. You cross the Neman River with Napoleon's invasion force. Hundreds of thousands of men enter Russian territory.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "18.mp3",
+  "row": 18
+ },
+ {
+  "text": "At first, morale is high. You have a powerful emperor, experienced officers, and an enormous army. Surely this will be easy.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "19.mp3",
+  "row": 19
+ },
+ {
+  "text": "Except the Russians refuse to give you the battle Napoleon wants. They retreat. And as they retreat, they leave less and less food behind.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "20.mp3",
+  "row": 20
+ },
+ {
+  "text": "Your supply wagons struggle to keep up. The roads are terrible. The distances are enormous. You march through heat, dust, and mud.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "21.mp3",
+  "row": 21
+ },
+ {
+  "text": "In August, at Smolensk, you finally get a fight. Cannons shake the walls. The Russians set the city on fire, and slip away again.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "s1.mp3",
+  "row": 22
+ },
+ {
+  "text": "Some days you barely get enough food to keep walking. You begin eating whatever you can find. Bread. Vegetables. A questionable turnip.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "22.mp3",
+  "row": 23
+ },
+ {
+  "text": "And your boots? Already developing holes.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "23.mp3",
+  "row": 24
+ },
+ {
+  "text": "But the worst enemy isn't the Russian army. It's something much smaller.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "24.mp3",
+  "row": 25
+ },
+ {
+  "text": "You imagine dying in a heroic battle. A cannonball. A cavalry charge. A dramatic final speech.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "25.mp3",
+  "row": 26
+ },
+ {
+  "text": "Instead, you get diarrhea.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "26.mp3",
+  "row": 27
+ },
+ {
+  "text": "Disease is devastating Napoleon's army. Typhus, dysentery, infections, contaminated water, and exhaustion spread through crowded camps.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "27.mp3",
+  "row": 28
+ },
+ {
+  "text": "Lice become a nightmare. You spend more time scratching yourself than holding your musket.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "28.mp3",
+  "row": 29
+ },
+ {
+  "text": "Men are becoming sick without ever seeing an enemy soldier. Your friend develops a fever. Then another. Then another.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "29.mp3",
+  "row": 30
+ },
+ {
+  "text": "You try to keep moving. Eventually, you catch something yourself. You're shaking, sweating, and barely able to stand. But somehow, you recover.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "30.mp3",
+  "row": 31
+ },
+ {
+  "text": "On September 7th, the Russians finally stand and fight, at a village called Borodino. It is one of the bloodiest days of the entire war. Tens of thousands fall in a single day. You survive, mostly by standing behind someone taller. Napoleon calls it a victory. The Russian army simply walks away.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "b1.mp3",
+  "row": 32
+ },
+ {
+  "text": "Then, in September, you finally reach Moscow. You think the war is over. You are very, very wrong.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "31.mp3",
+  "row": 33
+ },
+ {
+  "text": "You enter Moscow. But the city isn't the prize you expected. Much of it is burning.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "32.mp3",
+  "row": 34
+ },
+ {
+  "text": "The Russian army has withdrawn. The population has largely fled.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "33.mp3",
+  "row": 35
+ },
+ {
+  "text": "Napoleon waits for the Russian emperor to surrender. And waits. And waits. No peace agreement arrives.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "34.mp3",
+  "row": 36
+ },
+ {
+  "text": "Your food supplies are running out. Winter is approaching. Finally, in October, Napoleon orders the retreat.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "35.mp3",
+  "row": 37
+ },
+ {
+  "text": "You turn around. And realize something terrifying. You've already eaten your way through the land you need to cross to get home.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "36.mp3",
+  "row": 38
+ },
+ {
+  "text": "October 1812. You're heading west. The roads are full of exhausted soldiers, abandoned equipment, dead horses, and broken wagons.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "37.mp3",
+  "row": 39
+ },
+ {
+  "text": "Food becomes harder to find. Your boots are falling apart. You wrap your feet in cloth. Then you wrap them again.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "38.mp3",
+  "row": 40
+ },
+ {
+  "text": "The temperature drops. The first serious cold arrives. You see soldiers falling behind.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "39.mp3",
+  "row": 41
+ },
+ {
+  "text": "Some are injured. Some are sick. Others simply cannot keep walking. And the Russian forces are attacking the retreating army.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "40.mp3",
+  "row": 42
+ },
+ {
+  "text": "You don't think about victory anymore. You don't even think about Napoleon. You think about one thing. Home.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "41.mp3",
+  "row": 43
+ },
+ {
+  "text": "But there's still one enormous obstacle between you and safety. The Berezina River.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "42.mp3",
+  "row": 44
+ },
+ {
+  "text": "Late November. You reach the Berezina River. The Russian forces are closing in. There is no easy way across.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "43.mp3",
+  "row": 45
+ },
+ {
+  "text": "Napoleon's engineers construct bridges near the village of Studenka. They work in freezing water, building a way out while the army desperately waits.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "44.mp3",
+  "row": 46
+ },
+ {
+  "text": "Then the crossing begins. Soldiers. Wagons. Horses. Civilians. Everyone is trying to reach the other side.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "45.mp3",
+  "row": 47
+ },
+ {
+  "text": "The crowd becomes chaotic. You hear shouting. You hear gunfire. You see people pushing toward the bridges.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "46.mp3",
+  "row": 48
+ },
+ {
+  "text": "One bridge becomes unusable. The Russians are getting closer. You grab your friend's coat. You push forward.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "47.mp3",
+  "row": 49
+ },
+ {
+  "text": "One step. Another step. You finally reach the bridge. You cross.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "48.mp3",
+  "row": 50
+ },
+ {
+  "text": "And somehow... You're alive. Thousands of others don't make it.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "49.mp3",
+  "row": 51
+ },
+ {
+  "text": "But you're not home yet.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "50.mp3",
+  "row": 52
+ },
+ {
+  "text": "December. The remains of the army continue west. The men who started this campaign are mostly gone.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "51.mp3",
+  "row": 53
+ },
+ {
+  "text": "Some died from disease. Some were killed in battle. Others were captured, deserted, or simply disappeared during the retreat.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "52.mp3",
+  "row": 54
+ },
+ {
+  "text": "You keep walking. Your feet hurt. Your stomach is empty. Your uniform is barely recognizable.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "53.mp3",
+  "row": 55
+ },
+ {
+  "text": "Then, finally, you see it. The Neman River. The same river you crossed months ago, believing you were about to conquer Russia.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "54.mp3",
+  "row": 56
+ },
+ {
+  "text": "You cross back. You made it.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "55.mp3",
+  "row": 57
+ },
+ {
+  "text": "The invasion began with an enormous force. Only a fraction of that original force remained by the time the campaign ended.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "56.mp3",
+  "row": 58
+ },
+ {
+  "text": "The exact numbers depend on which troops and nationalities historians include. But the scale of the disaster is undeniable.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "57.mp3",
+  "row": 59
+ },
+ {
+  "text": "You were drafted. You marched across Russia. You survived hunger, disease, freezing weather, and the destruction of Napoleon's army. And somehow, you made it home.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "58.mp3",
+  "row": 60
+ },
+ {
+  "text": "Was it courage? Partly. Skill? Maybe. But a huge part of your survival came down to luck.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "59.mp3",
+  "row": 61
+ },
+ {
+  "text": "The right food. The right timing. The right people helping you. And being in the right place when the bridges were built.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "60.mp3",
+  "row": 62
+ },
+ {
+  "text": "You look at the little ticket that sent you on this journey. Number seven. You fold it. And put it away. Because you never want to draw a number again.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "61.mp3",
+  "row": 63
+ },
+ {
+  "text": "So, would you have survived Napoleon's Russian campaign? Or would you have paid someone to take your place? Tell me in the comments. And subscribe before your next draft notice arrives.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "62.mp3",
+  "row": 64
+ }
+]

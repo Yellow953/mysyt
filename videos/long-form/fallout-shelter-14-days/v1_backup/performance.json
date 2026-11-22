@@ -1,0 +1,422 @@
+[
+ {
+  "text": "A nuclear explosion has just happened. You have seconds to reach shelter.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "01.mp3",
+  "row": 1
+ },
+ {
+  "text": "You find a Cold War fallout shelter, slam the heavy door shut, and join forty strangers underground.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "02.mp3",
+  "row": 2
+ },
+ {
+  "text": "The radio says to stay inside. But for how long? Three days? Seven? Two weeks?",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "03.mp3",
+  "row": 3
+ },
+ {
+  "text": "You decide to play it safe. Fourteen days underground.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "04.mp3",
+  "row": 4
+ },
+ {
+  "text": "And by the end, you'll discover that surviving the explosion was only the beginning of your problems.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "05.mp3",
+  "row": 5
+ },
+ {
+  "text": "It's the early 1960s. The Cold War is at its peak, and people are preparing for the possibility of nuclear war.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "06.mp3",
+  "row": 6
+ },
+ {
+  "text": "Your shelter is not luxurious. There are metal bunk beds, barrels of water, emergency supplies, and enough space for everyone to sit uncomfortably close.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "07.mp3",
+  "row": 7
+ },
+ {
+  "text": "A man introduces himself. His name is Gary. He immediately tells you that he snores. You already hate Gary.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "08.mp3",
+  "row": 8
+ },
+ {
+  "text": "The radio crackles. Officials warn people to remain sheltered and wait for further instructions.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "09.mp3",
+  "row": 9
+ },
+ {
+  "text": "You look at the heavy concrete walls. They might be the only reason you're alive. So you settle in. You have no idea when you'll see sunlight again.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "10.mp3",
+  "row": 10
+ },
+ {
+  "text": "The first night is terrible. You barely sleep. Every little noise makes you think something is happening outside.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "11.mp3",
+  "row": 11
+ },
+ {
+  "text": "But morning arrives. And nothing changes. You eat breakfast. You drink water. You listen to the radio.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "12.mp3",
+  "row": 12
+ },
+ {
+  "text": "Then you count the ceiling tiles. Forty-eight. You count them again. Still forty-eight.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "13.mp3",
+  "row": 13
+ },
+ {
+  "text": "Gary has somehow made friends with everyone. You have somehow become the only person who dislikes him.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "14.mp3",
+  "row": 14
+ },
+ {
+  "text": "But there's something important happening outside. The radioactive fallout is beginning to lose its intensity. And time is working in your favor.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "15.mp3",
+  "row": 15
+ },
+ {
+  "text": "Here's something you probably didn't know.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "16.mp3",
+  "row": 16
+ },
+ {
+  "text": "After a nuclear explosion, radioactive fallout can settle onto the ground and expose people to dangerous radiation. But its radiation levels generally decrease rapidly over time.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "17.mp3",
+  "row": 17
+ },
+ {
+  "text": "There's a useful rule called the 7\u201310 rule.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "18.mp3",
+  "row": 18
+ },
+ {
+  "text": "It says that, as a rough approximation, every time the time since the explosion increases by a factor of seven, the radiation dose rate decreases by a factor of ten.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "19.mp3",
+  "row": 19
+ },
+ {
+  "text": "So, if the radiation level is 100 percent at one hour:",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "20.mp3",
+  "row": 20
+ },
+ {
+  "text": "After seven hours, it may be around 10 percent.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "21.mp3",
+  "row": 21
+ },
+ {
+  "text": "After forty-nine hours, around 1 percent.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "22.mp3",
+  "row": 22
+ },
+ {
+  "text": "That's a massive decrease in less than two days.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "23.mp3",
+  "row": 23
+ },
+ {
+  "text": "But don't get excited just yet. This doesn't mean you can automatically walk outside after 49 hours.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "24.mp3",
+  "row": 24
+ },
+ {
+  "text": "Radiation levels vary depending on where you are, how much fallout arrived, and the surrounding conditions. Your shelter, distance from contaminated areas, and official instructions still matter.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "25.mp3",
+  "row": 25
+ },
+ {
+  "text": "Still, one thing is clear. The first few days are especially important. And you're only getting started.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "26.mp3",
+  "row": 26
+ },
+ {
+  "text": "Five days underground. The excitement of surviving has officially disappeared.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "27.mp3",
+  "row": 27
+ },
+ {
+  "text": "Your meals consist of crackers, canned food, and whatever supplies were stored in the shelter.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "28.mp3",
+  "row": 28
+ },
+ {
+  "text": "You open another packet. Gary reaches for it. You slap his hand away.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "29.mp3",
+  "row": 29
+ },
+ {
+  "text": "Apparently, Gary has been taking extra food. The group starts arguing about portions.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "30.mp3",
+  "row": 30
+ },
+ {
+  "text": "Someone accuses someone else of hiding candy. A full investigation begins.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "31.mp3",
+  "row": 31
+ },
+ {
+  "text": "You discover that nuclear war might not be the only thing capable of destroying civilization. It might be Gary.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "32.mp3",
+  "row": 32
+ },
+ {
+  "text": "But the food situation is becoming serious. You don't know whether you'll be underground for another day or another month. So everyone starts counting supplies.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "33.mp3",
+  "row": 33
+ },
+ {
+  "text": "A week has passed. The radio finally picks up a clearer signal.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "34.mp3",
+  "row": 34
+ },
+ {
+  "text": "You hear reports about damaged buildings, emergency services, and areas affected by radioactive fallout. Some places are being evacuated. Others are still too dangerous to enter.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "35.mp3",
+  "row": 35
+ },
+ {
+  "text": "The group becomes restless. One man wants to open the door. Another says anyone who leaves is going to die.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "36.mp3",
+  "row": 36
+ },
+ {
+  "text": "You look at the shelter entrance. For seven days, that door has represented safety. Now it feels like a prison.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "37.mp3",
+  "row": 37
+ },
+ {
+  "text": "And you begin to understand the real problem. You can't see what's happening outside. You can't smell the air. You can't judge the danger by looking through a window.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "38.mp3",
+  "row": 38
+ },
+ {
+  "text": "You need information. And the radio is your only connection to the world.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "39.mp3",
+  "row": 39
+ },
+ {
+  "text": "The water supply becomes everyone's obsession. You check the remaining containers. There is enough for now, but you need to avoid wasting it.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "40.mp3",
+  "row": 40
+ },
+ {
+  "text": "You drink slowly. Gary claims the water tastes strange. You remind him that he has been eating crackers for eight days. He says that's different. Nobody knows how.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "41.mp3",
+  "row": 41
+ },
+ {
+  "text": "Meanwhile, the shelter's ventilation system keeps running. You realize how much you depend on systems you never normally think about.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "42.mp3",
+  "row": 42
+ },
+ {
+  "text": "Air. Water. Food. A working radio. Down here, those aren't conveniences. They're survival.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "43.mp3",
+  "row": 43
+ },
+ {
+  "text": "Eleven days underground. Nobody knows what's happening. So naturally, people start inventing stories.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "44.mp3",
+  "row": 44
+ },
+ {
+  "text": "Someone says the entire country has been destroyed. Someone else claims the government has abandoned everyone.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "45.mp3",
+  "row": 45
+ },
+ {
+  "text": "Gary says he heard a pizza truck outside. You ask how he heard a pizza truck through several feet of concrete. He says he has good hearing. You stop asking questions.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "46.mp3",
+  "row": 46
+ },
+ {
+  "text": "But beneath the jokes, the atmosphere is changing. People are exhausted. They argue over food, sleep, and every little inconvenience.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "47.mp3",
+  "row": 47
+ },
+ {
+  "text": "The biggest danger now isn't just the radiation. It's the uncertainty. You have to resist the temptation to make decisions based on rumors. You wait for reliable information.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "48.mp3",
+  "row": 48
+ },
+ {
+  "text": "Two weeks. Fourteen days underground. Then, finally, the radio delivers an important announcement.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "49.mp3",
+  "row": 49
+ },
+ {
+  "text": "Authorities have assessed the area and are providing instructions for people who can safely leave their shelters. Your district is among the areas being cleared for a controlled return.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "50.mp3",
+  "row": 50
+ },
+ {
+  "text": "You grab your bag. Gary grabs the last packet of crackers. Of course he does.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "51.mp3",
+  "row": 51
+ },
+ {
+  "text": "The heavy door opens. Sunlight floods the shelter. You step outside.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "52.mp3",
+  "row": 52
+ },
+ {
+  "text": "The street is damaged. Some buildings are broken. Emergency workers are moving through the area. The world hasn't magically returned to normal. But you can finally breathe fresh air.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "53.mp3",
+  "row": 53
+ },
+ {
+  "text": "And now you understand something. The fourteen days weren't a universal rule that everyone had to follow. They were a cautious planning period.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "54.mp3",
+  "row": 54
+ },
+ {
+  "text": "The 7\u201310 rule helps explain why fallout radiation generally decreases so quickly, but it doesn't tell you when your particular location is safe. That decision depends on actual conditions and official guidance.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "55.mp3",
+  "row": 55
+ },
+ {
+  "text": "In some situations, people may need to shelter longer. In others, authorities may allow a controlled departure earlier. The important thing is not to guess. It's to understand the danger, stay protected, and listen to reliable instructions.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "56.mp3",
+  "row": 56
+ },
+ {
+  "text": "You survived fourteen days underground. You learned about radioactive fallout. You learned the 7\u201310 rule. You learned how important food, water, ventilation, and information are.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "57.mp3",
+  "row": 57
+ },
+ {
+  "text": "And most importantly... You learned never to share a shelter with Gary.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "58.mp3",
+  "row": 58
+ },
+ {
+  "text": "Because when the world ends, the real question isn't how long you can survive underground. It's how long you can survive Gary.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "59.mp3",
+  "row": 59
+ },
+ {
+  "text": "Would you survive fourteen days in this shelter? And who would you rather be trapped with: Gary or forty strangers? Let me know in the comments. And subscribe for your next survival scenario.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "60.mp3",
+  "row": 60
+ }
+]
