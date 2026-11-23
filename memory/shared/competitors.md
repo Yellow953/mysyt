@@ -1,6 +1,6 @@
 # Competitors: the source of every idea
 Single source of truth for competitor channels and their proven videos. Stage A (`viral-research`) refreshes it; Stage B (`script-writer`) builds ideas ONLY from rows here.
-**LAST REFRESHED: 2026-11-21 (long-form track, Chrome read-only; see §0 below).**
+**LAST REFRESHED: 2026-11-23 (CEOzoned, Apefully, + 3 new channels from Joe's phone screenshots; see §0b). Rest: 2026-11-21 (§0).**
 Seeded 2026-10-31 by moving data out of research/short-form/2026-10-27..10-31 notes (no new numbers). Every number carries the date it was SEEN. Blank = not recorded; never fill a blank by guessing.
 
 **Columns**
@@ -31,6 +31,22 @@ Notes (hyp:): (1) Month-old hits on OminiAM did NOT carry the next 6 videos: pre
 
 ---
 
+## 0b. Refresh 2026-11-23 (Chrome read-only, channel Videos/Shorts tabs, numbers SEEN 2026-11-23; titles only, videos NOT opened)
+Joe added 3 channels from phone screenshots (The Clipping Files, Runic, Declassified). Norm = median of ~10 latest visible long videos.
+| Channel (subs) | Norm | Outliers (views, age) | Flops / notes |
+|---|---|---|---|
+| The Clipping Files (@theclippingfiles03, 1.94K, 42 videos) | in-format ~35K / off-format ~0.7K | Format "What If You Were the ONLY GUY in [female group]": Amazon Warrior Tribe 321K (13d), Medusa/Gorgons 143K (2d), Kunoichi 72K (5d), Vestal Virgins 62K (6d), Valkyries 37K (11d), Sirens 32K (9d), Medieval Witch Coven 17K (4d) | OFF-format flops: Pompeii 24h 312, Ultra Instinct WW1 691, Thanksgiving 961, Wild West duel 670, immortal 100,000 yrs 2.3K, dumbest wars 254. Shorts: 25 of 26 are 0.1-8K; only "Who plays GTA 6 first?" 107K |
+| Runic (@TheRunic, 14.7K, 27 videos, ~20 min) | ~150K (median of 25) | Lighthouse Keepers survive winter on a rock 1.3M; Pirates survive freezing nights 964K; Igloos stayed warm -50C 872K; Medieval castle -40C nights 826K; Japanese paper house -20C 630K; Medieval nobles in castles 637K; Vikings homes never froze 557K | Floor 9.6K: very consistent. All ~1-3 months old. Shorts tab: 2 test Shorts (79, 1K), no Shorts strategy |
+| Declassified (@DeclassifiedYTT, 1.01K, 9 videos, 6-12 min) | ~8K | "How Did US Soldiers Survive Freezing Nights in WW2?" 207K (7d); "Sleep in Foxholes During Winter?" 367K (1mo) | Same-topic repeat: both winner = cold + survival. Medics 864, Bulge feet 4.5K, bathroom 14K, boredom 3.1K, all-day 22K, food 7.6K |
+| CEOzoned (34.1K, 19 videos) | ~11.5K (median of 10 latest) | NVIDIA 1.4M, Coca-Cola 1.4M, Warren Buffett 433K (2w), ChatGPT 368K, Elon 285K, SpaceX 264K, Facebook 169K (all ~1 mo) | Latest 9 post-Buffett are 6.5-14K (Nokia 9.9K, Trump 6.5K, Gates 13K, Ferrari 13K, UFC 14K); KFC 48K, Apple 47K. Hits are the 2-3 universal mega-brands/people, not the format. No Shorts tab content |
+| Apefully (40.1K, 57 videos) | ~27K (median of 31 listed) | hair gray 411K (2w), eyesight 272K (4w), red hair 251K, periods 245K, blood types 209K, curly->straight hair 182K, short men 164K, morning sickness 141K, smell bad 128K, men going once 118K, older men 109K, left-handed 102K | autism 15K, nipples 7.4K, yawning 8.1K, gay-people what-if 4.3K (18h). Body/universal-flaw topics win |
+Reads (hyp: unless noted):
+1. Clipping Files: ONE format change in the last ~2 weeks (from mixed history/GTA to the "only guy" harem-POV format) took in-format videos to 17K-321K on a 1.9K-sub channel; every off-format upload in the same month is under ~2.3K. obs: 7 of 7 in-format >17K. Our own island long-form (Joe's pasted script, "only man on a women-only island") is the same format; check its stats.
+2. Runic + Declassified: "how did humans survive extreme cold/winter" is a live wave right now (Runic 10 of 25 videos 300K-1.3M; Declassified's 2 winners both cold). Seasonal tailwind (Nov-Feb) and Trends shows "how to survive winter without electricity / power outage in winter" as Breakout on YouTube search.
+3. CEOzoned: topic fame decides (NVIDIA/Coke/Buffett/ChatGPT) not the format; 9 straight videos at 6-14K after Buffett.
+4. Apefully: "Why evolution ..." is the only phrase with real YouTube-search volume in our test set (Trends).
+
+---
 ## 1. Channels Joe follows (his lists of 2026-10-28 and 2026-10-30)
 | Channel | Subs / videos (seen) | Typical views | Format, look | Notes |
 |---|---|---|---|---|
@@ -50,7 +66,7 @@ Notes (hyp:): (1) Month-old hits on OminiAM did NOT carry the next 6 videos: pre
 | Theo Explains | 552 (10-28) | 0.9K-1.8K | ancient-humans explainers | |
 | First Spark | 231 (10-28) | 9.9K-35K | near-identical thumbnails to Lore/Ink | |
 | Simply Vikings | 299 (10-28) | 1K-8.9K | Viking life | |
-| CEOzoned | 5.3K / 9 (10-28) | 51K-205K | "The ENTIRE History of X in N Minutes", metaphor visuals | |
+| CEOzoned | 34.1K / 19 (11-23; was 5.3K 10-28) | ~11.5K (11-23); NVIDIA/Coke 1.4M | "The ENTIRE History of X in N Minutes", metaphor visuals | |
 | Awaken | 9.1K / 4 (10-28) | 12K-75K besides the hit | what-if thought experiments, soft 3D blob people | |
 | Paint Professor | 208K (10-28) | 75K-578K | "POV: You're About To Experience X", hand-drawn, 15 min | |
 | Cave Crush (@CaveCrushLore) | 1.03K / 11 (10-31) | ~8.4K (median of 11 latest, 10-31; newest is 10 h old) | "What did cavemen/ancient humans do about [intimate daily thing]", ~10 min, a video every day | 2 of 11 are 5-11x: wave copier that found the taboo-body angle (cavewomen's underwear, toilet paper) |
@@ -62,8 +78,11 @@ Notes (hyp:): (1) Month-old hits on OminiAM did NOT carry the next 6 videos: pre
 | Ricks Clips (@RicksClips3000) | 170K / 150 (11-12) | ~7.4M (median of 10 latest Shorts, 11-12) | **Shorts only.** ~65 s "science/history parable" stories, round white-head 3D-cartoon characters with costumes (very close to our mascot look), one-line white captions | Joe 11-12. Pivoted ~mid-Oct 2026 from meme voiceovers over Minecraft (50K-4.3M, mostly <500K) to story parables (1M-33M). Flops after pivot are plain question-explainers (Painkillers 316K, Slot Machines 131K) |
 | POV Simple Finance (@POVSimpleFinance) | 15.6K / 42 (11-12) | ~88K (median of 10 latest, 11-12; 3 are < 2 days old) | "POV: She [left/mocked] you — N Years Later, She Found Out What You Built", ~21 min, daily, illustrated thumbnail with red "YOU" arrow label + the woman | Joe 11-12. Same formula as Nate's Money Map. Pre-pivot money POVs ("Your friends think you're broke", "old money for a year") 2.8-17K; revenge-success pivot 60K-684K |
 | Paper Billions (@PaperBillionsTV) | 6.48K / 3 (11-12) | n/a (3 videos) | money news explainers, 14-20 min, handwritten kinetic text on black ("drawn on paper"), cold-open with a shocking number | Joe 11-12. New channel: 989K + 716K + 48K in its first 5 days. News-jacking (market crash 11-05, Nvidia spy, IPO loss). No Shorts |
-| Apefully (@Apefully) | 23.6K / 35 (10-31) | ~15K (median of 16 latest, 10-31; newest 1 h old) | "Why Evolution [did X to humans] ([parenthetical twist])", 16-23 min | 6 of 16 are 6-35x: body/sex/taboo evolution wins |
+| Apefully (@Apefully) | 40.1K / 57 (11-23; was 23.6K 10-31) | ~15K (median of 16 latest, 10-31; newest 1 h old) | "Why Evolution [did X to humans] ([parenthetical twist])", 16-23 min | 6 of 16 are 6-35x: body/sex/taboo evolution wins |
 | Planet Cosmic (@PlanetCosmic) | 669 / 76 (11-03; 452 subs in Joe's screenshot a day or so earlier) | ~0.5-1K (most of 16 latest, 11-03) | ancient-humans explainers in the Lore/Ink wave, cartoon cavemen on a dark title card, 5-25 min, uploads almost daily, re-uploads the same title in several cuts | ONE outlier: "What Did Ancient Humans Do For Pleasure?" 458K in 3 d (277K at 1 d). Its first upload of the same title got 470 (11 d ago): same title, new cut/thumbnail = 1000x. Copier channel that hit once; added by Joe 2026-11-03 |
+| The Clipping Files (@theclippingfiles03) | 1.94K / 42 (11-23) | in-format ~35K, off-format ~0.7K | "What If You Were the ONLY GUY in [Amazon tribe / Valkyries / Sirens / Kunoichi / Vestal Virgins / Medusa]", 8-14 min, YOU label + red arrow, glamorous female cast | Joe 11-23. Format found ~2 weeks ago: 7/7 in-format 17K-321K |
+| Runic (@TheRunic) | 14.7K / 27 (11-23) | ~150K (median of 25) | "How did [humans/pirates/monks/Vikings] survive -30C winters in [shelter]", ~20 min illustrated | Joe 11-23. 10 of 25 at 300K-1.3M, floor 9.6K |
+| Declassified (@DeclassifiedYTT) | 1.01K / 9 (11-23) | ~8K | "What/How did US soldiers ... in WW2?" ~10 min, mascot in army helmet (very close to a round-head mascot) | Joe 11-23. Copy of the Ink Story WW2 wave; the 2 cold-survival videos won (207K, 367K) |
 
 ## 2. Proven videos (outliers)
 ### 2a. From Joe's channels

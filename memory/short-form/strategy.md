@@ -294,3 +294,9 @@ Built from ChatGPT scripts verbatim (~30-35 cr each, ~160 total): fallout-shelte
 - Thumbnails chosen by Joe: fallout D "14 DAYS?!", victorian E "SCORE 41?", napoleon A+B (Test & Compare), hibernate "HIBERNATE?!", space D "STUCK?!". Upload-ready 1280x720 files in each thumbnail/thumbnail.png.
 - Render scripts skip when _fixed.mp4 is newer than mix.wav and all chunks.
 - Upload plan + space fact check: videos/long-form/UPLOAD_PLAN.md. Open: hibernate _fixed.mp4 not made yet; cleanup NOT done (dry run would delete fallout's _fixed; wait until all _fixed exist and are uploaded).
+
+## 2026-11-23: Christmas research (Joe wants 2 Shorts + 2 long-form for Dec 1-25)
+research/short-form/2026-11-23-christmas-discover.md (Chrome: Trends + YouTube search). Trends peak now (100 on Nov 22). Findings: Christmas-history long-forms are thin supply (max ~52K), Santa what-if is saturated (all <1.3K), "Christmas was illegal" Shorts flopped (656 / 45), winning Shorts = Victorian London 109K, mall-Santa story 53K, 1900 gifts POV 21K. Waiting on Joe's pick (Gate: ideas). Upload long-forms by ~Dec 1-5. No credits spent.
+
+## 2026-11-23 (later): channels added + general (non-Christmas) research
+Joe's screenshots -> competitors.md §0b/§1: The Clipping Files ("ONLY GUY in X" format 7/7 at 17-321K), Runic (cold-survival, median ~150K), Declassified (WW2 cold 207K/367K); CEOzoned and Apefully refreshed. Notes: research/long-form/2026-11-23-general-discover.md. Waiting on Joe to choose Dec set (2 Shorts + 2 long-form).
