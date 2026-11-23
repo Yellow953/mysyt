@@ -30,8 +30,8 @@ Chapter times are from the voice timeline (video is 9:35); re-check against the 
 #Hibernation #WhatIf #Science #Bears #MrYellowScarf
 
 ## 4. Video
-/Users/yellow/Projects/MrYellowScarf/videos/long-form/humans-could-hibernate/output/humans-could-hibernate_fixed.mp4
-Note: (after render, then fix_glitches.py; NOT the raw humans-could-hibernate.mp4)
+/Users/yellow/Projects/MrYellowScarf/videos/long-form/humans-could-hibernate/output/humans-could-hibernate.mp4
+Note: glitch scan found 0 glitch frames, so no _fixed file is written; the plain final render is the upload file.
 
 ## 5. Thumbnail
 /Users/yellow/Projects/MrYellowScarf/videos/long-form/humans-could-hibernate/thumbnail/thumbnail.png
