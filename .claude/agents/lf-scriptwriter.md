@@ -30,3 +30,6 @@ Return: word count, runtime estimate, hook line, ending line, weakest moments, a
 - NO names for the mascot or anyone around him. Narrator is "you"; others are "your wife", "your mother". Never "I".
 - Romance/intimate premises: write up to tier 2 (heat, closeness, whispers, innuendo, clothed adults, end at a closed door).
 - Every setup must pay off; no dropped gags.
+
+## Joe's retention formula (2026-11-23): READ memory/long-form/playbook.md section "Joe feedback (2026-11-23, December batch)" BEFORE writing
+HOOK > CURIOSITY > ESCALATION > TWIST > PAYOFF. Time-stamped chapters (HOUR/DAY/WEEK), each introduces a new problem and ENDS with a micro-hook line into the next one. The hook names the stakes and teases an unanswered threat or ticking clock in the narration. The hero solves the real problem with logic planted earlier (no gag-chains). Concrete procedure details. Payoff reframes the premise, then a comic sting, one question, "Let me know in the comments. And subscribe...". Target genuinely 5-7 min (about 850-950 words). Supersedes the "550-650 words" line above.

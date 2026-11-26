@@ -1,0 +1,464 @@
+[
+ {
+  "text": "Imagine waking up tomorrow and discovering that your house has no electricity. No heating. No lights. No internet.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "01.mp3",
+  "row": 1
+ },
+ {
+  "text": "Outside, a massive winter storm is burying your neighborhood in snow. And the electricity company says it could take 72 hours to fix everything.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "02.mp3",
+  "row": 2
+ },
+ {
+  "text": "You think you can handle three days without power. But there's a problem.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "03.mp3",
+  "row": 3
+ },
+ {
+  "text": "Your house is slowly turning into a refrigerator. Your food has a countdown. Your phone is dying.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "04.mp3",
+  "row": 4
+ },
+ {
+  "text": "And somewhere nearby, your neighbor is about to make a mistake that could kill him.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "05.mp3",
+  "row": 5
+ },
+ {
+  "text": "You have 72 hours to survive. Let's see if you make it.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "06.mp3",
+  "row": 6
+ },
+ {
+  "text": "At first, it's almost exciting. You grab your flashlight, check your phone, and look outside.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "07.mp3",
+  "row": 7
+ },
+ {
+  "text": "Seventy-eight percent battery. Plenty of time.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "08.mp3",
+  "row": 8
+ },
+ {
+  "text": "You open the weather app. The storm is getting worse, and the roads are already covered.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "09.mp3",
+  "row": 9
+ },
+ {
+  "text": "Then you hear something. Silence.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "10.mp3",
+  "row": 10
+ },
+ {
+  "text": "Your refrigerator has stopped humming. Your heating system is dead. And suddenly, you realize just how much of your daily life depends on electricity.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "11.mp3",
+  "row": 11
+ },
+ {
+  "text": "First rule: stop wasting your phone battery. Turn on low-power mode, reduce screen brightness, and save it for emergency communication.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "12.mp3",
+  "row": 12
+ },
+ {
+  "text": "Next, check your emergency supplies. Water. Food. Flashlights. Batteries. Warm clothing.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "13.mp3",
+  "row": 13
+ },
+ {
+  "text": "Because the next few hours will determine how comfortable the next three days are. And your biggest problem hasn't even started.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "14.mp3",
+  "row": 14
+ },
+ {
+  "text": "Six hours later, the temperature inside your house is dropping. Your heating system isn't coming back anytime soon.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "15.mp3",
+  "row": 15
+ },
+ {
+  "text": "You can't heat the entire house, so you do something smarter. You choose one small room. Ideally, it's a room with few windows and good insulation.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "16.mp3",
+  "row": 16
+ },
+ {
+  "text": "You close the doors, block drafts around them with towels, and bring in your mattress, blankets, pillows, and warm clothes.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "17.mp3",
+  "row": 17
+ },
+ {
+  "text": "You dress in layers. A hat. Dry socks. Gloves. Multiple loose layers. And you avoid sweating, because damp clothing makes staying warm much harder.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "18.mp3",
+  "row": 18
+ },
+ {
+  "text": "You also keep everyone together in that room. One small space is much easier to keep comfortable than an entire house. For the first time, you feel like you actually have a plan.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "19.mp3",
+  "row": 19
+ },
+ {
+  "text": "But there's another countdown running in your kitchen.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "20.mp3",
+  "row": 20
+ },
+ {
+  "text": "You're hungry. You walk toward the refrigerator. You open it. Then close it. A few minutes later, you open it again.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "21.mp3",
+  "row": 21
+ },
+ {
+  "text": "Stop doing that! An unopened refrigerator generally keeps food safely cold for about four hours.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "22.mp3",
+  "row": 22
+ },
+ {
+  "text": "A full freezer can hold its temperature for approximately 48 hours, or around 24 hours if it's half full, provided you keep the door closed.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "23.mp3",
+  "row": 23
+ },
+ {
+  "text": "So you need to be smart. Eat refrigerated perishables first while they're still safe. Keep the freezer closed.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "24.mp3",
+  "row": 24
+ },
+ {
+  "text": "After that, rely on shelf-stable food: canned goods, crackers, peanut butter, and other supplies that don't require refrigeration.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "25.mp3",
+  "row": 25
+ },
+ {
+  "text": "And don't assume food is safe just because it smells normal. If you can't establish that something stayed at a safe temperature, throw it away. Losing food is annoying. Food poisoning during a blizzard is considerably worse.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "26.mp3",
+  "row": 26
+ },
+ {
+  "text": "Now, you have another problem. The temperature is dropping below freezing. And your pipes are starting to feel it.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "27.mp3",
+  "row": 27
+ },
+ {
+  "text": "Day two. You wake up, and your bedroom feels like a freezer. But the cold isn't only affecting you. It's affecting your plumbing.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "28.mp3",
+  "row": 28
+ },
+ {
+  "text": "Water inside exposed pipes can freeze, expand, and cause pipes to crack. So you open the cabinets beneath your sinks to allow warmer air to circulate.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "29.mp3",
+  "row": 29
+ },
+ {
+  "text": "If local guidance recommends it and your plumbing setup allows, you let vulnerable faucets drip slightly. You also locate your main water shut-off valve. Because if a pipe bursts, you need to stop the water quickly.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "30.mp3",
+  "row": 30
+ },
+ {
+  "text": "You check your supplies. There's enough food. Enough water. But your hands are freezing, and the house is getting increasingly uncomfortable.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "31.mp3",
+  "row": 31
+ },
+ {
+  "text": "Then you look toward the kitchen. Your gas oven is right there. And you start thinking... Maybe there's another way to heat the house.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "32.mp3",
+  "row": 32
+ },
+ {
+  "text": "You're cold. You're tired. And desperate people make desperate decisions.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "33.mp3",
+  "row": 33
+ },
+ {
+  "text": "You consider turning on the gas oven and leaving its door open. Maybe bringing your charcoal grill inside. Maybe running the car inside the garage with the door partly open.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "34.mp3",
+  "row": 34
+ },
+ {
+  "text": "Absolutely not. These are not heating solutions.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "35.mp3",
+  "row": 35
+ },
+ {
+  "text": "They can produce carbon monoxide, an invisible, odorless gas that can kill you.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "36.mp3",
+  "row": 36
+ },
+ {
+  "text": "And here's what makes it especially dangerous. You might not realize you're being poisoned.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "37.mp3",
+  "row": 37
+ },
+ {
+  "text": "Headaches. Dizziness. Nausea. Weakness. Confusion. You might think you're simply exhausted from the cold. But you're not.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "38.mp3",
+  "row": 38
+ },
+ {
+  "text": "Carbon monoxide poisoning can become life-threatening. Fuel-burning appliances must never be used indoors for improvised heating. Generators and grills belong outside, following the manufacturer's instructions and local safety guidance.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "39.mp3",
+  "row": 39
+ },
+ {
+  "text": "You decide to stick with your blankets. It isn't comfortable. But it's safer.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "40.mp3",
+  "row": 40
+ },
+ {
+  "text": "Unfortunately, your neighbor hasn't reached the same conclusion.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "41.mp3",
+  "row": 41
+ },
+ {
+  "text": "Two days have passed. Then, through your window, you notice something. Your neighbor has a generator. Finally! Someone has electricity.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "42.mp3",
+  "row": 42
+ },
+ {
+  "text": "But there's something wrong. He's running it inside his garage. You immediately recognize the danger.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "43.mp3",
+  "row": 43
+ },
+ {
+  "text": "You warn him that generators must be operated outdoors, at least 20 feet from the house, with exhaust directed away from windows, doors, and other openings.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "44.mp3",
+  "row": 44
+ },
+ {
+  "text": "He waves you off. He thinks the open garage door is enough. You return inside, hoping he'll listen.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "45.mp3",
+  "row": 45
+ },
+ {
+  "text": "A little later, your doorbell rings.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "46.mp3",
+  "row": 46
+ },
+ {
+  "text": "It's him. He's dizzy. His head hurts. And he feels sick.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "47.mp3",
+  "row": 47
+ },
+ {
+  "text": "You recognize the warning signs. You suspect carbon monoxide poisoning.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "48.mp3",
+  "row": 48
+ },
+ {
+  "text": "You get yourself and him into fresh air without entering or remaining in the contaminated area. You call emergency services and explain that carbon monoxide exposure is suspected. You don't go back inside to investigate or retrieve anything.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "49.mp3",
+  "row": 49
+ },
+ {
+  "text": "Minutes later, emergency responders arrive. Your neighbor is taken for medical treatment.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "50.mp3",
+  "row": 50
+ },
+ {
+  "text": "And you realize something terrifying. The machine he bought to protect his family from the blackout nearly killed him. The cold was dangerous. But the wrong solution was even more dangerous.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "51.mp3",
+  "row": 51
+ },
+ {
+  "text": "Day three. Your phone is at four percent.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "52.mp3",
+  "row": 52
+ },
+ {
+  "text": "You send one final message to someone you trust, letting them know you're safe and where you are. You switch it back off.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "53.mp3",
+  "row": 53
+ },
+ {
+  "text": "You check your water. A good emergency target is at least one gallon per person per day for drinking and basic sanitation, with additional water when conditions require it.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "54.mp3",
+  "row": 54
+ },
+ {
+  "text": "You keep eating. You stay in your insulated room. You avoid unnecessary physical activity that makes you sweat.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "55.mp3",
+  "row": 55
+ },
+ {
+  "text": "And you watch for signs of hypothermia. Uncontrollable shivering, exhaustion, confusion, fumbling hands, and slurred speech are serious warning signs.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "56.mp3",
+  "row": 56
+ },
+ {
+  "text": "If someone develops these symptoms, call emergency services, move them somewhere sheltered, remove wet clothing, and warm them gradually while waiting for help.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "57.mp3",
+  "row": 57
+ },
+ {
+  "text": "You also skip the whiskey your neighbor had offered you before the storm. Alcohol can make heat loss worse and impair your judgment.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "58.mp3",
+  "row": 58
+ },
+ {
+  "text": "At this point, you're exhausted. But you've made it this far. And then... You hear a sound. A familiar sound.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "59.mp3",
+  "row": 59
+ },
+ {
+  "text": "Click. The refrigerator starts humming. The lights come back. And then your heating system starts working again.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "60.mp3",
+  "row": 60
+ },
+ {
+  "text": "You just survived 72 hours without electricity during a winter storm. You didn't need to be a survival expert. You didn't need to build a fire in your living room. You needed a plan.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "61.mp3",
+  "row": 61
+ },
+ {
+  "text": "One warm room. Enough food and water. A way to protect your pipes. A charged phone and emergency supplies.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "62.mp3",
+  "row": 62
+ },
+ {
+  "text": "And most importantly, the ability to recognize dangerous decisions before making them. Because sometimes surviving an emergency isn't about doing something extraordinary. It's about avoiding one terrible mistake.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "63.mp3",
+  "row": 63
+ },
+ {
+  "text": "There's one thing you should do before the next winter storm. Get working carbon monoxide detectors installed on every level of your home and near sleeping areas, following the manufacturer's instructions.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "64.mp3",
+  "row": 64
+ },
+ {
+  "text": "Check them regularly. Prepare your emergency kit before the electricity goes out. Because when you're freezing, exhausted, and desperate, that's the worst possible time to start figuring out how to survive.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "65.mp3",
+  "row": 65
+ },
+ {
+  "text": "Now here's the question: If your electricity disappeared for 72 hours tomorrow, would your house actually be ready? Let me know in the comments. And subscribe, because the next survival scenario might be even worse.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "66.mp3",
+  "row": 66
+ }
+]

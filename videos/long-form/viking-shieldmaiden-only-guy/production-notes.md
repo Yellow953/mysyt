@@ -1,0 +1,9 @@
+# Production notes: viking-shieldmaiden-only-guy (2026-11-23) - BUILD PAUSED: image downloads blocked by network
+- Script verbatim (checked char for char): 58 voice clips, 1,202 words, voice 575.7 s, timeline total 577.85 s = 9:38 (34,671 frames @60). Long for a "5 min" idea: warn Joe.
+- Voice: audio/voice.wav + segments.json done, check_clips 0 suspicious of 58. Data: scripts/long-form/vik_data.py.
+- Art: ALL 35 images are generated on Higgsfield (job ids/urls in images/urls.txt, jobs.txt) but only sheetA, bgBeach, bgVillage are downloaded: the network (66% packet loss, cloudfront ~1 KB/s) stalled. Resume: `bash images/pfetch.sh` (3 concurrent, resumable, PIL-verified; partials in images/raw/*.part).
+- Remaining after download: split sheets (scripts/long-form/split_sheet_island.py, ROWS=2) into remotion/public/vik/ (names: sheetA m_stand m_walk m_point m_scared m_deadpan m_run m_cook m_fall; sheetB l_stand l_point h_shy h_offer w_axe w_laugh w_barrel w_cheer; sheetC c_stand c_laugh r_tired r_eat cauldron barrel bowl ladle), sprite_meta -> remotion/src/vikMeta.json, clean_yellow_vik.py on illustrations, copy to public/vik/img_iNN.png + bgX.png, luma/PIL check, vik_stills.mjs QC (~25 stills).
+- Built: remotion/src/VikLF.tsx (26 ILL / 32 CUT row tables, no overlays), VikRoot.tsx, vikIndex.ts, vikTimeline.json, remotion/vik_stills.mjs, scripts/long-form/render_pending_vik.sh (7 chunks, fix_glitches chain), mix_vik.py.
+- Music: audio/mix.wav = Bright Side (least used). Auditions: mix_brightside.wav, mix_medieval.wav (Medieval Astrology), mix_sailor.wav (Drunken Sailor).
+- Risk: tier-2 glamorous women, possible age-restriction/limited ads (see upload.md).
+- Weak spots (so far): sheetB/C first attempts came on dark gradients (redone, 0.5 cr extra); bust/cleavage on the sheet women is strong, tone down if YouTube limits ads.

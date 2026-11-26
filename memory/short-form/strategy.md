@@ -300,3 +300,22 @@ research/short-form/2026-11-23-christmas-discover.md (Chrome: Trends + YouTube s
 
 ## 2026-11-23 (later): channels added + general (non-Christmas) research
 Joe's screenshots -> competitors.md §0b/§1: The Clipping Files ("ONLY GUY in X" format 7/7 at 17-321K), Runic (cold-survival, median ~150K), Declassified (WW2 cold 207K/367K); CEOzoned and Apefully refreshed. Notes: research/long-form/2026-11-23-general-discover.md. Waiting on Joe to choose Dec set (2 Shorts + 2 long-form).
+
+## 2026-11-23 (night): December long-forms scripted (Joe's picks 5, 6, 7)
+videos/long-form/winter-blackout-72-hours, viking-shieldmaiden-only-guy, sparta-only-guy: script.md v1 each (packaging block + ~1,050 narrated words, ~8-9 min with Grady). Not approved, no credits. Shorts cut from them come after approval. Upload target Dec 1-5 for the blackout one.
+- (2026-11-23 later) Joe rejected Claude's 3 December scripts ("your scripts suck") and pasted ChatGPT's blackout + shieldmaiden scripts (saved verbatim) plus its retention formula; formula saved in memory/long-form/playbook.md and lf-scriptwriter. Sparta rewritten as v2 with the formula, awaiting Joe. Production not started, no credits.
+- (2026-11-23 later still) Joe pasted ChatGPT's Sparta script too: saved verbatim in videos/long-form/sparta-only-guy/script.md (Claude v2 kept as script-claude-v2-not-used.md). All 3 December long-forms now = ChatGPT scripts verbatim. Next: Joe OK to produce (credit cap, order, music audition, Flow thumbnails). Upload target: blackout Dec 1-5.
+
+## 2026-11-23 (night): December long-forms BUILT but blocked on downloads
+Voice/timeline/music/Remotion code done for winter-blackout-72-hours (10:44), viking-shieldmaiden-only-guy (9:38), sparta-only-guy (9:21); all art generated on Higgsfield (~33-35 cr each, ~103 total) but art downloads crawl (~1-2 KB/s, ~66% packet loss on Joe's machine, worsened by 3 parallel builds). Resume: blackout `bash scripts/long-form/finish_art_blk.sh` after images/fetch3.log shows ALLDONE; viking `bash videos/long-form/viking-shieldmaiden-only-guy/images/pfetch.sh` then split/clean/stills; sparta `images/dl_chunks.py` then `scripts/long-form/spa_finish_art.py`. Then Remotion Studio preview (`cd remotion && npx remotion studio src/<blk|vik|spa>Index.ts`), then render_pending_<p>.sh by Joe. Lesson: run ONE build's downloads at a time on this network. Open for Joe: all 3 run 9-11 min vs 5-7 target; Sparta reveal has no setup / "servants"; tier-2 ad-risk images (Sparta i05,i08,i09,i19,i21; Viking sheetB women).
+
+## 2026-11-24 blackout: night scenes added (Joe: "why all daytime?"). Hour 6/30/48 rows use night bg/illustrations (bg*N, i*N). Standing rule refined: no-dark rule is per-video; night is OK when the script is at night, kept bright/readable. Studio preview with sound: composition Blk30-with-audio. Known nit: neighbor skin tone differs between i42N (brown) and i47N/i49N (light).
+
+## 2026-11-25 Sparta: art complete (30 images), sheetA regenerated (first came back black-glow, unkeyable; +0.25cr), Spa30-with-audio preview comp added. Joe previewing before render. Viking still blocked on downloads (5/35).
+
+- 2026-11-25 blackout thumbnail chosen by Joe: thumb_A (72 HOURS?! with frosty text, red 72) saved as thumbnail/thumbnail.png (1280x720).
+
+- 2026-11-25 Sparta thumbnails: Joe uses BOTH thumb_E and thumb_F (Higgsfield, i24 women style) for A/B Test & Compare; saved as thumbnail_E.png / thumbnail_F.png (1280x720). Viking thumbnail prompts rewritten v2 (mascot + several shieldmaidens, headline baked in).
+- 2026-11-25 Viking thumbnail chosen by Joe: thumb_A (ONLY MAN?!) -> thumbnail/thumbnail.png 1280x720.
+
+- 2026-11-26 Joe uploaded blackout, sparta, viking. cleanup_lf.py --apply on all three (freed 8.6 GB: raw60.mp4 + non-fixed renders), deleted sparta images/parts + raw_old. Kept _fixed.mp4, thumbnails, voice, scripts. Left: output/chunks (~4 GB) and audio audition mixes (asked Joe). .gitignore now ignores download scratch.

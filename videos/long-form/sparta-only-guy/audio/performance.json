@@ -1,0 +1,555 @@
+[
+ {
+  "text": "You wake up on a beach. Your ship is destroyed. Your clothes are soaked.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "01.mp3",
+  "scene": "i01"
+ },
+ {
+  "text": "And the first thing you see is a group of armed soldiers marching along the coastline.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "02.mp3",
+  "scene": "i02"
+ },
+ {
+  "text": "You ask a fisherman where you are. He looks at you like you're insane.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "03.mp3",
+  "scene": "c01"
+ },
+ {
+  "text": "Then he says one word.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "04.mp3",
+  "scene": "c01"
+ },
+ {
+  "text": "Sparta.",
+  "tag": "deadpan",
+  "pause": 0.45,
+  "clip": "05.mp3",
+  "scene": "c01"
+ },
+ {
+  "text": "You have just landed in one of the most feared societies in ancient Greece.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "06.mp3",
+  "scene": "i04"
+ },
+ {
+  "text": "And there's a problem. You're a foreigner.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "07.mp3",
+  "scene": "i04"
+ },
+ {
+  "text": "Sparta was famously suspicious of outsiders, and you have no idea how to explain yourself.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "08.mp3",
+  "scene": "i04"
+ },
+ {
+  "text": "But then you hear something interesting.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "09.mp3",
+  "scene": "c02"
+ },
+ {
+  "text": "Most Spartan men spend much of their time in military and communal life rather than at home. Their households are run by women.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "10.mp3",
+  "scene": "c02"
+ },
+ {
+  "text": "And those women are about to become your only chance of survival.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "11.mp3",
+  "scene": "c02"
+ },
+ {
+  "text": "You find a farmhouse outside the city. You knock. The door opens.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "12.mp3",
+  "scene": "i05"
+ },
+ {
+  "text": "A Spartan woman stands in front of you. Red cloak. Confident expression. Javelin in hand.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "13.mp3",
+  "scene": "i05"
+ },
+ {
+  "text": "She looks at your clothes. Then at your face. Then at your very suspicious foreign sandals.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "14.mp3",
+  "scene": "i06"
+ },
+ {
+  "text": "She asks who you are. You try explaining. She understands almost nothing.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "15.mp3",
+  "scene": "c03"
+ },
+ {
+  "text": "Then she hears soldiers approaching on the road. Her expression changes. She grabs your arm and pulls you inside. \"Quiet.\"",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "16.mp3",
+  "scene": "i07"
+ },
+ {
+  "text": "You don't know why she's helping you. But you quickly discover that this isn't an ordinary household.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "17.mp3",
+  "scene": "c04"
+ },
+ {
+  "text": "The women manage the property, organize the servants, oversee supplies, and control much of the family's daily life.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "18.mp3",
+  "scene": "i08"
+ },
+ {
+  "text": "Spartan women could own and inherit land, giving some of them considerable economic influence.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "19.mp3",
+  "scene": "i08"
+ },
+ {
+  "text": "In fact, Aristotle complained that women in Sparta had too much power.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "20.mp3",
+  "scene": "c05"
+ },
+ {
+  "text": "And looking at the woman standing in front of you... You begin to understand his problem.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "21.mp3",
+  "scene": "c05"
+ },
+ {
+  "text": "She points toward the kitchen. Apparently, you're staying. But there's one condition. You must earn your keep.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "22.mp3",
+  "scene": "c06"
+ },
+ {
+  "text": "At sunrise, someone throws a tunic at your face. \"Get up.\"",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "23.mp3",
+  "scene": "c07"
+ },
+ {
+  "text": "You walk outside. Everyone is exercising.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "24.mp3",
+  "scene": "c07"
+ },
+ {
+  "text": "Spartan women were known for physical training, and ancient writers described their running, wrestling, and athletic competitions.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "25.mp3",
+  "scene": "i09"
+ },
+ {
+  "text": "You think you'll simply watch. Wrong. The matron points at you. Apparently, you're joining.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "26.mp3",
+  "scene": "i09"
+ },
+ {
+  "text": "You start running. A woman passes you. Then another. Then a girl passes you.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "27.mp3",
+  "scene": "c08"
+ },
+ {
+  "text": "She turns around, runs backward, and asks if you're okay. You're not.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "28.mp3",
+  "scene": "c08"
+ },
+ {
+  "text": "By the time you reach the end of the courtyard, everyone else is already finished. The matron looks at you.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "29.mp3",
+  "scene": "c08"
+ },
+ {
+  "text": "\"Tomorrow, faster.\"",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "30.mp3",
+  "scene": "c08"
+ },
+ {
+  "text": "You consider escaping. But then you remember the soldiers outside.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "31.mp3",
+  "scene": "c09"
+ },
+ {
+  "text": "You decide that dying from exercise is probably better than being arrested. At least, that's what you tell yourself.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "32.mp3",
+  "scene": "c09"
+ },
+ {
+  "text": "Dinner arrives. A bowl of something black. You smell it. Your stomach immediately files a complaint.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "33.mp3",
+  "scene": "i11"
+ },
+ {
+  "text": "It's Spartan black broth. Ancient accounts describe a dish made with ingredients including pork, blood, vinegar, and salt.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "34.mp3",
+  "scene": "i11"
+ },
+ {
+  "text": "Legend says a visitor from another Greek city once tasted it and finally understood why Spartans were supposedly so brave.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "35.mp3",
+  "scene": "c10"
+ },
+ {
+  "text": "You take a spoonful. Your face changes. The entire table stops eating.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "36.mp3",
+  "scene": "c10"
+ },
+ {
+  "text": "The matron watches you. You force a smile. \"Delicious.\" She raises an eyebrow. \"Liar.\" Everyone laughs.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "37.mp3",
+  "scene": "c10"
+ },
+ {
+  "text": "But then she pushes another bowl toward you. You stare at it. This is no longer dinner. This is psychological warfare.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "38.mp3",
+  "scene": "c11"
+ },
+ {
+  "text": "And just when you think the evening can't get worse... Someone knocks at the front door.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "39.mp3",
+  "scene": "c11"
+ },
+ {
+  "text": "A man walks into the house. A Spartan soldier. The matron's husband.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "40.mp3",
+  "scene": "c12"
+ },
+ {
+  "text": "In traditional accounts of Sparta, married men were expected to spend considerable time in communal military life, and Plutarch describes some visits to wives taking place secretly.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "41.mp3",
+  "scene": "c12"
+ },
+ {
+  "text": "He sits down. He talks about training. He complains about the food at the communal mess.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "42.mp3",
+  "scene": "c12"
+ },
+ {
+  "text": "You almost laugh. The man is describing food that somehow sounds even worse than your black broth.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "43.mp3",
+  "scene": "c12"
+ },
+ {
+  "text": "Then he stops talking. He looks toward the storage room. Your heart stops.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "44.mp3",
+  "scene": "i13"
+ },
+ {
+  "text": "He stands. Walks toward the giant clay jar. And looks directly at it. You can't move.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "45.mp3",
+  "scene": "i13"
+ },
+ {
+  "text": "He puts his hand on the lid. Then the matron speaks. \"Don't.\"",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "46.mp3",
+  "scene": "i14"
+ },
+ {
+  "text": "He turns around. She looks at him. He looks at her. And after a very long silence, he sits back down.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "47.mp3",
+  "scene": "i14"
+ },
+ {
+  "text": "You have never been so grateful for a woman with a terrifying personality.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "48.mp3",
+  "scene": "c13"
+ },
+ {
+  "text": "But the husband has noticed something. Your sandals. And now he knows there's a foreigner in the house.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "49.mp3",
+  "scene": "c13"
+ },
+ {
+  "text": "The next morning, an officer arrives. Someone reported seeing a foreigner near the household. He's searching for you.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "50.mp3",
+  "scene": "i15"
+ },
+ {
+  "text": "He asks the matron whether she's hiding anyone. She says no.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "51.mp3",
+  "scene": "i15"
+ },
+ {
+  "text": "Then he notices your sandals beside the entrance. He picks one up. It's enormous.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "52.mp3",
+  "scene": "i16"
+ },
+ {
+  "text": "He looks at it. Then at the matron. Then toward the storage room.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "53.mp3",
+  "scene": "i16"
+ },
+ {
+  "text": "You're hiding behind a wooden partition, holding your breath. The officer takes a step forward.",
+  "tag": "urgent",
+  "pause": 0.45,
+  "clip": "54.mp3",
+  "scene": "i17"
+ },
+ {
+  "text": "But the matron walks directly between him and the door. She explains that you're a guest under her protection.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "55.mp3",
+  "scene": "i18"
+ },
+ {
+  "text": "Ancient Greek hospitality, known as xenia, placed serious importance on respecting guests and hosts.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "56.mp3",
+  "scene": "c14"
+ },
+ {
+  "text": "But hospitality isn't a magical legal shield. The officer can still question you. And he knows it.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "57.mp3",
+  "scene": "c14"
+ },
+ {
+  "text": "He tells her that a foreigner cannot simply disappear inside a Spartan household.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "58.mp3",
+  "scene": "c14"
+ },
+ {
+  "text": "Then he makes an offer. If she reveals where you're hiding, he'll leave her family out of the investigation.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "59.mp3",
+  "scene": "c14"
+ },
+ {
+  "text": "She looks at him. Then smiles. And says something you will never forget.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "60.mp3",
+  "scene": "i19"
+ },
+ {
+  "text": "\"You're welcome to search the house.\"",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "61.mp3",
+  "scene": "i19"
+ },
+ {
+  "text": "The officer looks around. He knows she's challenging him. He also knows that making an enemy of a powerful household could create problems of its own.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "62.mp3",
+  "scene": "i19"
+ },
+ {
+  "text": "He leaves. But not before saying he'll return tomorrow. You have one night to figure out how to escape.",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "63.mp3",
+  "scene": "c15"
+ },
+ {
+  "text": "The matron finally tells you the truth. She knew you were hiding from soldiers from the beginning.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "64.mp3",
+  "scene": "i20"
+ },
+ {
+  "text": "But she didn't protect you because she felt sorry for you. She protected you because you saved her household from a problem.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "65.mp3",
+  "scene": "i20"
+ },
+ {
+  "text": "The foreign soldiers who had been searching the coastline were actually looking for stolen supplies. And you recognized the markings on the wreckage from their ship.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "66.mp3",
+  "scene": "c16"
+ },
+ {
+  "text": "You told her where their stolen cargo had been hidden. She used that information to recover property belonging to her family. Now she owes you a favor.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "67.mp3",
+  "scene": "c16"
+ },
+ {
+  "text": "She hands you a cloak. A pair of sandals. And a small bag of food. Your escape route is ready.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "68.mp3",
+  "scene": "i21"
+ },
+ {
+  "text": "At sunrise, a merchant ship will leave the harbor. You'll be on it. You thank her. She nods.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "69.mp3",
+  "scene": "i21"
+ },
+ {
+  "text": "Then points toward the dining table. One final bowl of black broth.",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "70.mp3",
+  "scene": "i22"
+ },
+ {
+  "text": "You look at it. You look at her. And for the first time, you drink the entire thing without complaining. The household goes silent.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "71.mp3",
+  "scene": "i22"
+ },
+ {
+  "text": "Then the matron smiles. \"Perhaps you have learned something.\"",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "72.mp3",
+  "scene": "i22"
+ },
+ {
+  "text": "You reach the harbor. The ship is waiting. The matron stands on the beach with the other women. You wave goodbye.",
+  "tag": "low",
+  "pause": 0.45,
+  "clip": "73.mp3",
+  "scene": "i23"
+ },
+ {
+  "text": "Then she calls out one final instruction. \"Next time, learn to run faster.\"",
+  "tag": "dry",
+  "pause": 0.45,
+  "clip": "74.mp3",
+  "scene": "i24"
+ },
+ {
+  "text": "You laugh. You survived Sparta. Not because you were stronger. Not because you could fight.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "75.mp3",
+  "scene": "i24"
+ },
+ {
+  "text": "But because you learned when to stay quiet, when to listen, and who to trust.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "76.mp3",
+  "scene": "c17"
+ },
+ {
+  "text": "And honestly... You never want to see another bowl of black broth again.",
+  "tag": "wry",
+  "pause": 0.45,
+  "clip": "77.mp3",
+  "scene": "c17"
+ },
+ {
+  "text": "So here's the question. Would you survive two weeks in a Spartan women's household? Or would you get caught on the first morning?",
+  "tag": "curious",
+  "pause": 0.45,
+  "clip": "78.mp3",
+  "scene": "c17"
+ },
+ {
+  "text": "And which ancient civilization should we send you to next? Subscribe for the next POV adventure.",
+  "tag": "warm",
+  "pause": 0.45,
+  "clip": "79.mp3",
+  "scene": "c17"
+ }
+]

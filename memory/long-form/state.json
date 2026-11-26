@@ -1,6 +1,6 @@
 {
  "_readme": "Source of truth for the long-form track. Read this first when Joe says 'continue the long-form project'. Update on every stage change. Approvals are recorded ONLY from Joe's chat messages, with date and the exact thing approved.",
- "updated": "2026-11-22",
+ "updated": "2026-11-23",
  "track": {
   "status": "built-awaiting-first-research",
   "decided": [
@@ -47,6 +47,14 @@
    {
     "date": "2026-11-19",
     "decision": "Joe uploaded salary-public-what-if, ikea-ice-storm-30-days, lottery-winner-levels; approved cleanup of output/chunks + raw60.mp4 (+ salary's broken original mp4). Kept finals, thumbnails, voice, images, mixes."
+   },
+   {
+    "date": "2026-11-23",
+    "decision": "Joe picked 3 December long-forms (winter-blackout-72-hours, viking-shieldmaiden-only-guy, sparta-only-guy) to script first; Shorts cut from them later. Claude drafted scripts v1 (videos/long-form/<slug>/script.md), not approved."
+   },
+   {
+    "date": "2026-11-23",
+    "decision": "Joe: Claude scripts rejected; ChatGPT retention formula adopted as standing long-form script rules (playbook + lf-scriptwriter). Blackout + shieldmaiden = ChatGPT scripts verbatim."
    }
   ],
   "credit_rule": "Ask Joe before any run over 20 credits (a 5-min video is about 20-30). Ask before every thumbnail art spend.",
@@ -250,6 +258,24 @@
    "pillar": 1,
    "source": "demand-research + YouTube scan (research/long-form/2026-11-18-demand-youtube.md)",
    "doc": "https://claude.ai/artifact/9ntp6Upjts7Cwu8ed7rg3m"
+  },
+  {
+   "slug": "winter-blackout-72-hours",
+   "status": "script = Joe's ChatGPT script VERBATIM (2026-11-23); Claude v1 rejected; awaiting production OK (no credits)",
+   "date": "2026-11-23",
+   "pillar": 1
+  },
+  {
+   "slug": "viking-shieldmaiden-only-guy",
+   "status": "script = Joe's ChatGPT script VERBATIM (2026-11-23); Claude v1 rejected; awaiting production OK (no credits)",
+   "date": "2026-11-23",
+   "pillar": 3
+  },
+  {
+   "slug": "sparta-only-guy",
+   "status": "script = Joe's ChatGPT script VERBATIM (2026-11-23); Claude v1 rejected, v2 not used; awaiting production OK (no credits)",
+   "date": "2026-11-23",
+   "pillar": 3
   }
  ],
  "projects": [

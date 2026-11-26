@@ -35,3 +35,9 @@ assets/music/*.wav
 .DS_Store
 *.log
 *.bak
+
+# Download scratch (slow-network chunk parts, raw extensionless downloads, QC stills)
+videos/**/images/parts/
+videos/**/images/raw/
+videos/**/images/raw_old/
+videos/**/qc/

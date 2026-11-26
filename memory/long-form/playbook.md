@@ -156,3 +156,16 @@ Open on a paradox, not an intro ("everything still exists, so why would the worl
 - ALWAYS spell-check the baked headline before accepting (hibernate came back "HYBERNATE?!"). Meter/graphic thumbnails must match the number in the headline.
 - Make 1280x720 under 2 MB copies as thumbnail/thumbnail.png (cleanup_lf.py's safety check needs that name).
 - cleanup_lf.py keeps the NEWEST mp4: run it only after every _fixed.mp4 exists and is final, else it can delete the fixed file.
+
+## Joe feedback (2026-11-23, December batch): "your scripts suck" + the ChatGPT retention formula -> STANDING script rules
+Joe pasted ChatGPT's blackout and shieldmaiden scripts (saved VERBATIM; Claude v1 kept as script-claude-v1-rejected.md) and ChatGPT's own reasoning. Rules (replace any gag-chain or "cute ending" defaults):
+1. FORMULA: HOOK > CURIOSITY > ESCALATION > TWIST > PAYOFF. Every 20-40 s something visually/emotionally/narratively changes; every 60 s the stakes rise or the story turns. Keep open loops alive the whole video and reward viewers for staying.
+2. Techniques to use in EVERY long-form: open loops, curiosity gaps, pattern interrupts, escalation, micro-hooks (each chapter's LAST lines tease the next problem, e.g. "But there's another countdown running in your kitchen"), delayed answers, emotional POV (viewer = protagonist), ticking clock, unexpected payoff, no static narration, no intro/greeting, "always give a reason to watch another 30 s".
+3. STRUCTURE (5-7 min): 0:00-0:15 shocking hook; 0:15-0:35 setup + stakes + first open loop; 0:35-1:30 beginning/first challenge; 1:30-2:45 escalation (resolve one question, open another); 2:45-4:00 turning point (plan changes, stakes up); 4:00-5:00+ payoff, resolve loops, unexpected final consequence.
+4. HOOK must name what is at risk and tease an unanswered threat in the narration itself ("your neighbor is about to make a mistake that could kill him", "They've already decided what you're going to do"), end with a ticking clock or promise.
+5. TIME-STAMPED CHAPTERS ("HOUR 24", "DAY 3", "WEEK 2") that each introduce a NEW problem; each chapter is the consequence of the previous one and escalates scale (person > village > army).
+6. THE HERO SOLVES THE REAL PROBLEM WITH LOGIC, not a gag: plant the problem a chapter earlier (stew is awful + food is short), then a clever, concrete move (read the enemy: they are cold and hungry; offer stew AND negotiate a trade). Concrete procedure details (recipe steps, safety steps, terms of the deal) make it feel real.
+7. Payoff reframes the premise in one line ("you made fighting less valuable than cooperating"), then a comic sting (axe lessons start tomorrow) and ONE question + "Let me know in the comments. And subscribe for the next POV adventure."
+8. What Claude's v1 did wrong: gags without stakes (ladle jokes, 12-year-old aside), no explicit ticking clock, no teased threat in the hook, chapters that did not hand over to the next problem, practical advice thinner than ChatGPT's, sentimental close.
+9. LENGTH: scripts must genuinely run 5-7 min (earlier ones looked long but gave 2.5-3 min). Grady reads ~1,100-1,340 narrated words in 9-11 min, so ~850-950 words is the 7-min target; state the estimate.
+Owner: lf-scriptwriter (updated). Proposal for Shorts (not applied): the same micro-hook + ticking-clock craft for Shorts scripts; Joe to approve.
